@@ -1,4 +1,4 @@
 streamlit
-pulp[cbc]>=4.0
+pulp[cbc]==4.3.1
 matplotlib
 numpy
